@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width,initial-scale=1'>
+    <title>Cited</title>
+    <meta name="description" content="Media coverage of Substack writers">
+
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@200..900&display=swap" rel="stylesheet">
+
+    <script src='https://unpkg.com/crossfilter2@1.4.8/crossfilter.js'></script>
+    <script src='https://d3js.org/d3.v7.min.js'></script>
+    <script src='https://unpkg.com/dc@4.2.7/dist/dc.js'></script>
+
+    <link href='https://cdn.jsdelivr.net/npm/dc@4.2.7/dist/style/dc.min.css' rel='stylesheet' type='text/css'>
+    <link href='css/style.css' rel='stylesheet' type='text/css'>
+</head>
+
+<body>
+    <div id="loading-overlay" class="loading-hidden">
+        <div class="spinner"></div>
+    </div>
+
+    <div id='app-container'>
+        <!-- Header Row -->
+        <header id='app-header'>
+            <div id='header-left'>
+                <h1 id='header-title'>Cited <span class='title-sub-inline'>Substack Coverage</span></h1>
+                <div id='substack-author' class='subtitle-author'></div>
+            </div>
+            <div id='header-right'>
+                <a id='substack-site-link' class='site-link' href='#' target='_blank' rel='noopener' style='display:none'></a>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main id='main-content'>
+
+            <!-- Home View -->
+            <div id='home-view'>
+                <div id='substacks-grid'></div>
+            </div>
+
+            <!-- Detail View -->
+            <div id='detail-view' style='display:none'>
+                <!-- Filter Zone -->
+                <div id='filter-zone'>
+                    <div id='chart-month'></div>
+                    <div id='filter-col-outlet' class='filter-column'>
+                        <div id='chart-publication'></div>
+                    </div>
+                    <div id='filter-col-author' class='filter-column'>
+                        <div id='chart-authors'></div>
+                    </div>
+                    <div id='filter-col-stacked' class='filter-column'>
+                        <div id='chart-center-column'></div>
+                    </div>
+                </div>
+
+                <!-- Results Zone -->
+                <div id='results-zone'>
+                    <div id='results-header'>
+                        <div id='results-header-top'>
+                            <div id='menu-info'></div>
+                            <div id='results-header-actions'>
+                                <span id='updated-stories' class='updated-label'></span>
+                                <button id='download-csv' class='download-button' title='Download filtered stories as CSV'>CSV <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M12 15l-5-5M12 15l5-5M5 21h14"/></svg></button>
+                            </div>
+                        </div>
+                        <div id='filters'></div>
+                    </div>
+                    <div id='chart-list'></div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src='js/site.js'></script>
+</body>
+</html>

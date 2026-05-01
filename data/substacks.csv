@@ -1,0 +1,27 @@
+substackId,substackName,authorName,lastName,authorAliases,substackUrl,customDomain,substackSlug,slug,sentenceCount,storyCount,top3MediaOutlets,active,abandoned,slug
+1,Lawyer Oyer,Liz Oyer,Oyer,"['Elizabeth Oyer', 'Elizabeth G. Oyer']",https://lizoyer.substack.com,https://www.lawyeroyer.com,lizoyer,lawyer-oyer,443,456,"Alternet, CBS News, The Independent",True,False,lawyer-oyer
+2,Slow Boring,Matthew Yglesias,Yglesias,['Matt Yglesias'],https://slowboring.substack.com,https://www.slowboring.com,slowboring,slow-boring,1607,2407,"Political Wire, Washington Post, Reason",True,False,slow-boring
+3,Letters from an American,Heather Cox Richardson,Richardson,['HCR'],https://heathercoxrichardson.substack.com,,heathercoxrichardson,letters-from-an-american,0,0,,False,False,letters-from-an-american
+4,Popular Information,Judd Legum,Legum,[],https://popularinformation.substack.com,https://popular.info,popularinformation,popular-information,2887,3429,"Political Wire, Alternet, The New Civil Rights Movement",True,False,popular-information
+5,Noahpinion,Noah Smith,Smith,[],https://noahpinion.substack.com,https://www.noahpinion.blog,noahpinion,noahpinion,1035,1733,"Washington Post, Naked Capitalism, The Arkansas Democrat",True,False,noahpinion
+6,Unpopular Front,John Ganz,Ganz,[],https://johnganz.substack.com,https://www.unpopularfront.news,johnganz,unpopular-front,0,0,,False,False,unpopular-front
+7,Chartbook,Adam Tooze,Tooze,[],https://adamtooze.substack.com,,adamtooze,chartbook,0,0,,False,False,chartbook
+8,The Anti-Authoritarian Playbook,Scot Nakagawa,Nakagawa,[],https://antiauthoritarianplaybook.substack.com,,antiauthoritarianplaybook,the-anti-authoritarian-playbook,9,12,"Hyperallergic, The Guardian, The Nation",True,False,the-anti-authoritarian-playbook
+9,Silver Bulletin,Nate Silver,Silver,[],https://natesilver.substack.com,https://www.natesilver.net,natesilver,silver-bulletin,0,0,,False,False,silver-bulletin
+10,Law Dork,Chris Geidner,Geidner,[],https://lawdork.substack.com,https://www.lawdork.com,lawdork,law-dork,584,640,"Wonkette, Daily Kos, Talking Points Memo",True,False,law-dork
+11,Civil Discourse,Joyce Vance,Vance,['Joyce White Vance'],https://joycevance.substack.com,,joycevance,civil-discourse,2112,2727,"The New Civil Rights Movement, Newsweek, Alternet",True,False,civil-discourse
+12,Today's Edition Newsletter,Robert B. Hubbell,Hubbell,['Robert Hubbell'],https://roberthubbell.substack.com,,roberthubbell,todays-edition-newsletter,71,75,"Diane Ravitch, Greenfield Recorder, Salon",True,False,todays-edition-newsletter
+13,"Abortion, Every Day",Jessica Valenti,Valenti,[],https://jessica.substack.com,,jessica,abortion-every-day,331,429,"Wonkette, Common Dreams, Salon",True,False,abortion-every-day
+14,Hopium Chronicles,Simon Rosenberg,Rosenberg,[],https://simonwdc.substack.com,https://www.hopiumchronicles.com,simonwdc,hopium-chronicles,647,808,"Daily Kos, Washington Post, The New Civil Rights Movement",True,False,hopium-chronicles
+15,Rickipedia,Rick Perlstein,Perlstein,[],https://rickperlstein.substack.com,,rickperlstein,rickipedia,0,0,,False,False,rickipedia
+16,Robert Reich,Robert Reich,Reich,[],https://robertreich.substack.com,,robertreich,robert-reich,0,0,,False,False,robert-reich
+17,Public Notice,Aaron Rupar,Rupar,[],https://aaronrupar.substack.com,https://www.publicnotice.co,aaronrupar,public-notice,4508,5762,"The New Civil Rights Movement, Inquisitr, Wonkette",True,False,public-notice
+18,Off Message,Brian Beutler,Beutler,[],https://brianbeutler.substack.com,https://www.offmessage.net,brianbeutler,off-message,284,483,"Political Wire, New Republic, Daily Kos",True,False,off-message
+19,American Crisis,Margaret Sullivan,Sullivan,[],https://margaretsullivan.substack.com,,margaretsullivan,american-crisis,0,0,,False,False,american-crisis
+20,The Time of Monsters,Jeet Heer,Heer,[],https://jeetheer.substack.com,,jeetheer,the-time-of-monsters,534,958,"The Nation, Common Dreams, Alternet",True,False,the-time-of-monsters
+21,Paul Krugman,Paul Krugman,Krugman,[],https://paulkrugman.substack.com,,paulkrugman,paul-krugman,0,0,,False,False,paul-krugman
+22,Greg Sargent,Greg Sargent,Sargent,[],https://gsargent.substack.com,,gsargent,greg-sargent,0,0,,False,False,greg-sargent
+23,The Present Age,Parker Molloy,Molloy,[],https://parkermolloy.substack.com,https://www.readtpa.com,parkermolloy,the-present-age,254,399,"The New Civil Rights Movement, Alternet, Wonkette",True,False,the-present-age
+24,The Contrarian,Jennifer Rubin,Rubin,"['Norm Eisen', 'Jennifer Rubin and Norm Eisen']",https://contrarian.substack.com,,jenrubincontrarian,the-contrarian,0,0,,False,False,the-contrarian
+25,Strength In Numbers,G. Elliott Morris,Morris,['Elliott Morris'],https://gelliottmorris.substack.com,https://www.gelliottmorris.com,gelliottmorris,strength-in-numbers,0,0,,False,False,strength-in-numbers
+26,Pure Unadulterated Molly,Molly Jong-Fast,Jong-Fast,[],https://mollyjongfast.substack.com,,mollyjongfast,pure-unadulterated-molly,0,0,,False,False,pure-unadulterated-molly
