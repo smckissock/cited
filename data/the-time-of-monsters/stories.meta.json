@@ -1,12 +1,12 @@
 {
   "csv": {
     "file": "stories.csv",
-    "generated_at": "2026-05-01T00:58:44.194235Z",
-    "rows": 958
+    "generated_at": "2026-05-06T13:12:02.760172Z",
+    "rows": 964
   },
   "gz": {
     "file": "stories.csv.gz",
-    "generated_at": "2026-05-01T00:58:44.194235Z",
-    "rows": 958
+    "generated_at": "2026-05-06T13:12:02.760172Z",
+    "rows": 964
   }
 }

@@ -5,6 +5,13 @@
     --gap-sm: 8px;
     --gap-md: 16px;
     --gap-lg: 24px;
+    --header-title-size: 34px;
+    --header-title-weight: 700;
+    --header-title-color: #111;
+    --header-author-size: 19px;
+    --header-author-weight: 500;
+    --header-author-color: #888;
+    --header-author-gap: 2px;
 }
 
 html, body {
@@ -52,7 +59,8 @@ a, a:visited, a:hover, a:focus, a:active {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 3px;
+    gap: var(--header-author-gap);
+    align-items: flex-start;
 }
 
 #header-right {
@@ -64,11 +72,13 @@ a, a:visited, a:hover, a:focus, a:active {
 }
 
 #header-title {
-    font-size: 42px;
-    font-weight: 700;
+    font-size: var(--header-title-size);
+    font-weight: var(--header-title-weight);
     margin: 0;
+    padding: 0;
+    text-indent: 0;
     line-height: 1;
-    color: #111;
+    color: var(--header-title-color);
     white-space: nowrap;
 }
 
@@ -80,11 +90,13 @@ a, a:visited, a:hover, a:focus, a:active {
 }
 
 .subtitle-author {
-    font-size: 15px;
-    font-weight: 600;
-    color: #333;
+    font-size: var(--header-author-size);
+    font-weight: var(--header-author-weight);
+    color: var(--header-author-color);
     line-height: 1;
-    margin-top: -5px;
+    margin: 0;
+    padding: 0;
+    text-indent: 0;
 }
 
 .site-link {
